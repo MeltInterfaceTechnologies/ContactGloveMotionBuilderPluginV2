@@ -8,7 +8,7 @@ Use ContactGlove3 Pro to animate a hand skeleton in Autodesk MotionBuilder and r
 
 - Windows 11 (x64).
 - Autodesk MotionBuilder 2024, 2025, 2026, or 2027. The installer includes a separate plugin for each of these versions.
-- ContactGlove3 Pro and [DivingStation](https://melt-interface-technologies.com/download/?product=contactglove3pro).
+- ContactGlove3 Pro and [DivingStation](https://melt-interface-technologies.com/download/?product=contactglove3pro) 2.0.0 or later.
 
 For ContactGlove1 or ContactGlove2, use [MotionBuilder Plugin V1](https://docs.melt-interface-technologies.com/en/docs/contact/sdks/motionbuilder).
 
@@ -16,7 +16,7 @@ For ContactGlove1 or ContactGlove2, use [MotionBuilder Plugin V1](https://docs.m
 
 1. Close MotionBuilder. On this repository's **Releases** page, download `ContactGloveMotionBuilderV2_Installer_<version>.exe`. Run it and select your installed MotionBuilder version.
 2. Start DivingStation, connect and calibrate your gloves, and check that finger tracking works. For a first setup, run DivingStation and MotionBuilder on the same PC.
-3. In MotionBuilder's **Asset Browser**, open **Devices** and drag **ContactGlove v2** into the scene. Under **Model binding**, select **Create**.
+3. In MotionBuilder's **Asset Browser**, open **Templates → Devices** and drag **ContactGlove v2** into the Viewer. Under **Model binding**, select **Create**.
 4. Set the device to **Online** and **Live**. If DivingStation asks you to approve the connection, allow it. Move your fingers and check that the hand skeleton follows.
 
 The defaults for a same-PC connection are DivingStation IP `127.0.0.1`, DivingStation port `25791`, and receive port `25788`. Take the device offline before changing its settings. If you use more than one glove pair, add a device for each pair, set a different **Receive port** on each device, and select the left and right gloves by ID instead of **Auto**.

@@ -1,0 +1,8 @@
+/build*/
+/out/
+/dist/
+/.vs/
+CMakeUserPresets.json
+__pycache__/
+
+/external/ContactGloveSDKv2Cpp/
