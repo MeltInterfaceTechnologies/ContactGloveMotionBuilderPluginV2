@@ -4,6 +4,8 @@
 
 Use ContactGlove3 Pro to animate a hand skeleton in Autodesk MotionBuilder and record finger motion in a take.
 
+[User guide](https://docs.melt-interface-technologies.com/en/docs/contact/sdks/motionbuilder-v2) · [Recording and saving](https://docs.melt-interface-technologies.com/en/docs/contact/sdks/motionbuilder-v2/recording)
+
 ## Requirements
 
 - Windows 11 (x64).
@@ -14,7 +16,7 @@ For ContactGlove1 or ContactGlove2, use [MotionBuilder Plugin V1](https://docs.m
 
 ## Get started
 
-1. Close MotionBuilder. On this repository's **Releases** page, download `ContactGloveMotionBuilderV2_Installer_<version>.exe`. Run it and select your installed MotionBuilder version.
+1. Close MotionBuilder. On the [GitHub Releases page](https://github.com/MeltInterfaceTechnologies/ContactGloveMotionBuilderPluginV2/releases), download `ContactGloveMotionBuilderV2_Installer_<version>.exe`. Run it and select your installed MotionBuilder version.
 2. Start DivingStation, connect and calibrate your gloves, and check that finger tracking works. For a first setup, run DivingStation and MotionBuilder on the same PC.
 3. In MotionBuilder's **Asset Browser**, open **Templates → Devices** and drag **ContactGlove v2** into the Viewer. Under **Model binding**, select **Create**.
 4. Set the device to **Online** and **Live**. If DivingStation asks you to approve the connection, allow it. Move your fingers and check that the hand skeleton follows.

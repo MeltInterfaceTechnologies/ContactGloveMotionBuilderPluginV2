@@ -4,6 +4,8 @@
 
 ContactGlove3 Proの指の動きをAutodesk MotionBuilderに取り込み、手の骨格を動かしたり、テイクに録画したりできます。
 
+[利用ガイド](https://docs.melt-interface-technologies.com/ja/docs/contact/sdks/motionbuilder-v2) · [録画と保存](https://docs.melt-interface-technologies.com/ja/docs/contact/sdks/motionbuilder-v2/recording)
+
 ## 動作環境
 
 - Windows 11（x64）
@@ -14,7 +16,7 @@ ContactGlove1・2には[MotionBuilder Plugin V1](https://docs.melt-interface-tec
 
 ## はじめに
 
-1. MotionBuilderを終了します。このリポジトリの「Releases」から `ContactGloveMotionBuilderV2_Installer_<version>.exe` をダウンロードして実行し、お使いのMotionBuilderのバージョンを選びます。
+1. MotionBuilderを終了します。[GitHub Releases](https://github.com/MeltInterfaceTechnologies/ContactGloveMotionBuilderPluginV2/releases)から `ContactGloveMotionBuilderV2_Installer_<version>.exe` をダウンロードして実行し、お使いのMotionBuilderのバージョンを選びます。
 2. DivingStationを起動し、グローブを接続してキャリブレーションします。指の動きが反映されることを確認してください。初めて使うときは、DivingStationとMotionBuilderを同じPCで起動すると設定が簡単です。
 3. MotionBuilderの「Asset Browser」で「Templates」→「Devices」を開き、「ContactGlove v2」をViewerにドラッグします。「Model binding」で「Create」を選びます。
 4. Deviceの「Online」と「Live」をオンにします。DivingStationに接続の承認が表示された場合は、接続を許可します。指を動かし、手の骨格が追従するか確認してください。
